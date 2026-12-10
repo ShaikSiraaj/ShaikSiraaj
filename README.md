@@ -5,7 +5,7 @@
 
 📍 India | 🎓 B.Tech Information Technology Student at ANITS
 
-📧 **Email:** [shaiksiraaj026@gmail.com](mailto:shaiksiraaj026@gmail.com)
+📧 **Email:** [shaiksiraaj026@gmail.com](mailto:shaiksiraaj026@gmail.com) [shaiksiraaj052@gmail.com].(mailto:shaiksiraaj052@gmail.com)
 
 - 🔭 **Currently working on:** Feedback Engine – an AI/ML-powered feedback intelligence project.
 - 🌱 **Currently learning:** Generative AI, LLMs, RAG, AI Agents and advanced application development.
